@@ -381,6 +381,11 @@ When sending PRs, please put the new paper at the correct chronological position
   **UAV-Flow Colosseo: A Real-World Benchmark for Flying-on-a-Word UAV Imitation Learning**.
   *Xiangyu Wang, Donglin Yang, Yue Liao, Wenhao Zheng, wenjun wu, Bin Dai, Hongsheng Li, Si Liu*.
   Arxiv 2025. [[paper](https://arxiv.org/abs/2505.15725)]
+- 🔍 🏃
+  **FlySearch: Exploring how vision-language models explore**.
+  *Adam Pardyl, Dominik Matuszek, Mateusz Przebieracz, Marek Cygan, Bartosz Zieliński, Maciej Wołczyk*.
+  NeurIPS 2025. [[paper](https://arxiv.org/abs/2506.02896)] [[code](https://github.com/gmum/FlySearch)] [[project](https://flysearch.pardyl.com/)]
+
 - 📊 🏃
   **DeliveryBench: Can Agents Earn Profit in Real World?**.
   *Lingjun Mao, Jiawei Ren, Kun Zhou, Jixuan Chen, Ziqiao Ma, Lianhui Qin*.
@@ -496,6 +501,11 @@ When sending PRs, please put the new paper at the correct chronological position
   **Hierarchical Instruction-aware Embodied Visual Tracking**.
   *Kui Wu, Hao Chen, Churan Wang, Fakhri Karray, Zhoujun Li, Yizhou Wang, Fangwei Zhong*.
   Arxiv 2025. [[paper](https://arxiv.org/abs/2505.20710)]
+
+- 🏃 🔍
+  **Active Object Tracking with Occluded Targets Estimation and Adversarial Reinforcement Learning**.
+  *Zheng Chen, Wengang Zhou, Houqiang Li*.
+  ICME 2025. [[paper](https://doi.org/10.1109/ICME59968.2025.11210141)] [[code](https://github.com/HopeChanger/AOT-ARL)]
 
 - 🏃 🔍
   **CoMaTrack: Competitive Multi-Agent Game-Theoretic Tracking with Vision-Language-Action Models**.
