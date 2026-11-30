@@ -88,6 +88,11 @@ When sending PRs, please put the new paper at the correct chronological position
   *Turhan Can Kargin, Wojciech Jasiński, Adam Pardyl, Bartosz Zieliński, Marcin Przewięźlikowski*.
   International Journal of Computer Vision (IJCV) 2026. [[paper](https://doi.org/10.1007/s11263-026-03112-7)] [[arXiv](https://arxiv.org/abs/2601.11729)]
 
+- 📊 🔍
+  **Who Is Ego? Scaling Cross-View Camera Wearer Identification and Segmentation beyond Humans**.
+  *Yifan Jin, Zheng Zhang, Tianwen Qian, Dong Wang, Bo Zhao, Yanwei Fu, Yuqian Fu*.
+  Arxiv 2026. [[paper](https://arxiv.org/abs/2611.34489)]
+
 ### <a name="text-detection"></a> Text Detection and Recognition
 - 📊
   **UnrealText: Synthesizing Realistic Scene Text Images from the Unreal World**.
