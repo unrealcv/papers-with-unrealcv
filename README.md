@@ -355,6 +355,11 @@ When sending PRs, please put the new paper at the correct chronological position
   *Yuhang Dai, Yinwei Wu, Ziyue Lin, Han Ji, Xingyi Yang*.
   Preprint 2026. [[code](https://github.com/yuhangdai427/NoPeWorld)] [[project](https://nopeworld.github.io/)]
 
+- 📊 🏃 🔍
+  **EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory**.
+  *Yiyan Ji, Ziteng Feng, Jiayi Tian, Qianqian Xie, Jingbo Wang, Jiaming Wang, Hang Zhang, Fei Wang, Yuting Xu, Tianlin Zhang, Xu Hu, Xiuxian Li, Wei Zhang, Mingyang Yin, Jia Lu, Junran Peng, Zhaoxiang Zhang, Mu Xu, Jiaheng Liu*.
+  Arxiv 2026. [[paper](https://arxiv.org/abs/2611.36464)] [[code](https://github.com/NJU-LINK/EmbodiedExploreGym)] [[project](https://nju-link.github.io/EmbodiedExploreGym.github.io/)]
+
 ### <a name="visual-navigation"></a> Visual Navigation
 
 - 🏃
