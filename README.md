@@ -115,6 +115,11 @@ When sending PRs, please put the new paper at the correct chronological position
   *Minghui Liao, Boyu Song, Shangbang Long, Minghang He, Cong Yao, Xiang Bai*.
   Science China Information Sciences 2020. [[paper](https://doi.org/10.1007/s11432-019-2737-0)]
 
+- 📊 🔍
+  **Open-Vocabulary Scene Text Recognition via Pseudo-Image Labeling and Margin Loss**.
+  *Xuhua Ren, Hengcan Shi, Jin Li*.
+  Arxiv 2024. [[paper](https://arxiv.org/abs/2403.07518)]
+
 - 📊
   **TextNeRF: A Novel Scene-Text Image Synthesis Method based on Neural Radiance Fields**.
   *Jialei Cui, Jianwei Du, Wenzhuo Liu, Zhouhui Lian*.
@@ -835,6 +840,11 @@ When sending PRs, please put the new paper at the correct chronological position
   **Learning to Estimate Kernel Scale and Orientation of Defocus Blur with Asymmetric Coded Aperture**.
   *Jisheng Li, Qi Dai, Jiangtao Wen*.
   ICASSP 2021. [[paper](https://doi.org/10.1109/ICASSP39728.2021.9413920)]
+
+- 🏃
+  **A Photorealistic Digital Twin for a Tank Truck Washing Robotic System**.
+  *Luís Vicente, Pedro Lomelino, Fernando Carreira, Francisco M. Campos, Mário J. G. C. Mendes, J. M. F. Calado*.
+  PRO-VE / IFIP AICT 2022. [[paper](https://doi.org/10.1007/978-3-031-14844-6_5)]
 
 - 📊
   **Can Synthetic Data Improve Multi-Class Counting of Surgical Instruments?**.
