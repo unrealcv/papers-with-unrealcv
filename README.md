@@ -80,6 +80,11 @@ When sending PRs, please put the new paper at the correct chronological position
   IJCNN 2021. [[paper](https://arxiv.org/abs/2104.11776)] [[code](https://github.com/3dperceptionlab/unrealrox-plus)]
 
 - 📊
+  **A framework for synthetic image generation and augmentation for improving automatic sewer pipe defect detection**.
+  *ChunFai Siu, Mingzhu Wang, Jack C.P. Cheng*.
+  Automation in Construction 2022. [[paper](https://doi.org/10.1016/j.autcon.2022.104213)]
+
+- 📊
   **UR-MAT: A Multimodal, Material-Aware Synthetic Dataset of Urban Scenarios**.
   *Debora Russo, Nicola Mazzocca, Valeria Vittorini*.
   ACM Multimedia 2025. [[paper](https://dl.acm.org/doi/10.1145/3746027.3758314)]
@@ -106,9 +111,24 @@ When sending PRs, please put the new paper at the correct chronological position
  ACCV 2020. [[paper](https://openaccess.thecvf.com/content/ACCV2020/papers/Wu_Synthetic-to-Real_Unsupervised_Domain_Adaptation_for_Scene_Text_Detection_in_the_ACCV_2020_paper.pdf)] [[code](https://github.com/weijiawu/SyntoReal_STD)]
 
 - 📊
+  **SynthText3D: synthesizing scene text images from 3D virtual worlds**.
+  *Minghui Liao, Boyu Song, Shangbang Long, Minghang He, Cong Yao, Xiang Bai*.
+  Science China Information Sciences 2020. [[paper](https://doi.org/10.1007/s11432-019-2737-0)]
+
+- 📊
   **TextNeRF: A Novel Scene-Text Image Synthesis Method based on Neural Radiance Fields**.
   *Jialei Cui, Jianwei Du, Wenzhuo Liu, Zhouhui Lian*.
   CVPR 2024. [[paper](https://openaccess.thecvf.com/content/CVPR2024/html/Cui_TextNeRF_A_Novel_Scene-Text_Image_Synthesis_Method_based_on_Neural_CVPR_2024_paper.html)] [[code](https://github.com/cuijl-ai/TextNeRF)]
+
+- 📊
+  **Enhancing scene text detectors with realistic text image synthesis using diffusion models**.
+  *Ling Fu, Zijie Wu, Yingying Zhu, Yuliang Liu, Xiang Bai*.
+  Computer Vision and Image Understanding 2025. [[paper](https://doi.org/10.1016/j.cviu.2024.104224)]
+
+- 📊
+  **What Is Wrong with Synthetic Data for Scene Text Recognition? A Strong Synthetic Engine with Diverse Simulations and Self-Evolution**.
+  *Xingsong Ye, Yongkun Du, JiaXin Zhang, Chen Li, Jing Lyu, Zhineng Chen*.
+  Arxiv 2026. [[paper](https://arxiv.org/abs/2602.06450)] [[code](https://github.com/YesianRohn/UnionST)]
 
 ### <a name="person-reid"></a> Person Re-identification
 - 📊
@@ -125,6 +145,11 @@ When sending PRs, please put the new paper at the correct chronological position
   **Cloning Outfits From Real-World Images to 3D Characters for Generalizable Person Re-Identification**.
   *Yanan Wang, Xuezhi Liang, Shengcai Liao*.
   CVPR 2022. [[paper](https://openaccess.thecvf.com/content/CVPR2022/html/Wang_Cloning_Outfits_From_Real-World_Images_to_3D_Characters_for_Generalizable_CVPR_2022_paper.html)]
+
+- 📊 🔍
+  **Is Synthetic Dataset Reliable for Benchmarking Generalizable Person Re-Identification?**.
+  *Cuicui Kang*.
+  IJCB 2022. [[paper](https://doi.org/10.1109/IJCB54206.2022.10007952)]
 
 - 📊
   **Robust Person Re-Identification with Wireless Signals**
@@ -144,6 +169,11 @@ When sending PRs, please put the new paper at the correct chronological position
   **Large-Scale Training Data Search for Object Re-Identification**.
   *Yue Yao, Tom Gedeon, Liang Zheng*.
   CVPR 2023. [[paper](https://openaccess.thecvf.com/content/CVPR2023/html/Yao_Large-Scale_Training_Data_Search_for_Object_Re-Identification_CVPR_2023_paper.html)] [[code](https://github.com/yorkeyao/SnP)]
+
+- 📊
+  **CCUP: A Controllable Synthetic Data Generation Pipeline for Pretraining Cloth-Changing Person Re-Identification Models**.
+  *Yujian Zhao, Chengru Wu, Yinong Xu, Xuanzheng Du, Ruiyu Li, Guanglin Niu*.
+  ICME 2025. [[paper](https://doi.org/10.1109/ICME59968.2025.11209188)]
 
 ### <a name="activity"></a> Activity Recognition
 - 🔍
@@ -197,6 +227,11 @@ When sending PRs, please put the new paper at the correct chronological position
   *Haotian Wang, Aoran Xiao, Xiaoqin Zhang, Meng Yang, Shijian Lu*.
   ICCV 2025. [[paper](https://openaccess.thecvf.com/content/ICCV2025/html/Wang_PacGDC_Label-Efficient_Generalizable_Depth_Completion_with_Projection_Ambiguity_and_Consistency_ICCV_2025_paper.html)]
 
+- 📊
+  **Scale Propagation Network for Generalizable Depth Completion**.
+  *Haotian Wang, Meng Yang, Xinhu Zheng, Gang Hua*.
+  IEEE TPAMI 2025. [[paper](https://doi.org/10.1109/TPAMI.2024.3513440)] [[code](https://github.com/Wang-xjtu/SPNet)]
+
 ### <a name="reconstruction"></a> Scene Reconstruction
 - 📊
   **Submodular Trajectory Optimization for Aerial 3D Scanning**.
@@ -214,6 +249,12 @@ When sending PRs, please put the new paper at the correct chronological position
   **Path Planning for Active V-Slam Based on Reinforcement Learning**.
   *Borui Li, Fuchun Sun, Huaping Liu, Bin Fang*.
   International Conference on Cognitive Systems and Signal Processing 2019. [[paper](https://link.springer.com/chapter/10.1007/978-981-13-7986-4_42)]
+
+- 🔍
+  **Adaptive View Planning for Aerial 3D Reconstruction**.
+  *Cheng Peng, Volkan Isler*.
+  ICRA 2019. [[paper](https://doi.org/10.1109/ICRA.2019.8793532)]
+
 - 📊
   **UnrealNavigation: Simulation Software for testing SLAM in Virtual Reality**.
   *Anne M. Bettens, Benjamin Morrell, Mauricio Coen, Neil McHenry, Xiaofeng Wu, Peter Gibbens, Gregory Chamitoff*.
@@ -279,6 +320,11 @@ When sending PRs, please put the new paper at the correct chronological position
  *Tae Soo Kim, Bohoon Shim, Michael Peven, Weichao Qiu, Alan Yuille, Gregory D. Hager*.
  WACV 2022. [[paper](https://openaccess.thecvf.com/content/WACV2022W/RWS/papers/Kim_Learning_From_Synthetic_Vehicles_WACVW_2022_paper.pdf)] [[dataset](https://archive.org/details/saved-v-1)]
 
+- 📊
+  **A Unified Framework for Domain Adaptive Pose Estimation**.
+  *Donghyun Kim, Kaihong Wang, Kate Saenko, Margrit Betke, Stan Sclaroff*.
+  ECCV 2022. [[paper](https://doi.org/10.1007/978-3-031-19827-4_35)]
+
 - 🏃
   **Proactive Multi-Camera Collaboration for 3D Human Pose Estimation**.
   *Hai Ci\*, Mickel Liu\*, Xuehai Pan\*, Fangwei Zhong, Yizhou Wang*.
@@ -304,6 +350,11 @@ When sending PRs, please put the new paper at the correct chronological position
   *Arunkumar Rathinam, Haytam Qadadri, Djamila Aouada*.
   ICRA 2024. [[paper](https://ieeexplore.ieee.org/document/10611231)] [[code](https://github.com/ArunkumarRathinam/SPADES)]
 
+- 📊 🔍
+  **Geometry-Biased Transformer for Robust Multi-View 3D Human Pose Reconstruction**.
+  *Olivier Moliner, Sangxia Huang, Kalle Åström*.
+  FG 2024. [[paper](https://doi.org/10.1109/FG59268.2024.10581930)]
+
 - 📊
   **2D Pre-Training for 3D Pose Estimation**.
   *Liyao Jiang, Ruichen Chen, Keith G. Mills*.
@@ -324,6 +375,21 @@ When sending PRs, please put the new paper at the correct chronological position
   **5D Light Field Synthesis from a Monocular Video**.
   *Kyuho Bae, Andre Ivan, Hajime Nagahara, In Kyu Park*.
   Arxiv 2019. [[paper](https://arxiv.org/abs/1912.10687)]
+
+- 📊
+  **Deep Multi Depth Panoramas for View Synthesis**.
+  *Kai-En Lin, Zexiang Xu, Ben Mildenhall, Pratul P. Srinivasan, Yannick Hold-Geoffroy, Stephen DiVerdi, Qi Sun, Kalyan Sunkavalli, Ravi Ramamoorthi*.
+  ECCV 2020. [[paper](https://doi.org/10.1007/978-3-030-58601-0_20)]
+
+- 📊
+  **Learning To Compose 6-DOF Omnidirectional Videos Using Multi-Sphere Images**.
+  *Jisheng Li, Yuze He, Yubin Hu, Yuxing Han, Jiangtao Wen*.
+  ICIP 2021. [[paper](https://doi.org/10.1109/ICIP42928.2021.9506127)]
+
+- 🔍
+  **NeuralRemaster: Phase-Preserving Diffusion for Structure-Aligned Generation**.
+  *Yu Zeng, Charles Ochoa, Mingyuan Zhou, Vishal M. Patel, Vitor Guizilini, Rowan McAllister*.
+  Arxiv 2025. [[paper](https://arxiv.org/abs/2512.05106)] [[code](https://github.com/zengxianyu/structured-noise)] [[project](https://yuzeng-at-tri.github.io/ppd-page/)]
 
 - 📊
   **SolarRenderer: Few-Step Generative Reference Rendering**.
@@ -407,6 +473,16 @@ When sending PRs, please put the new paper at the correct chronological position
   *Yiyan Ji, Ziteng Feng, Jiayi Tian, Qianqian Xie, Jingbo Wang, Jiaming Wang, Hang Zhang, Fei Wang, Yuting Xu, Tianlin Zhang, Xu Hu, Xiuxian Li, Wei Zhang, Mingyang Yin, Jia Lu, Junran Peng, Zhaoxiang Zhang, Mu Xu, Jiaheng Liu*.
   Arxiv 2026. [[paper](https://arxiv.org/abs/2611.36464)] [[code](https://github.com/NJU-LINK/EmbodiedExploreGym)] [[project](https://nju-link.github.io/EmbodiedExploreGym.github.io/)]
 
+- 📊
+  **Memorizon: Training World Models Beyond Their Context Window**.
+  *Tingting Liao, Xuezhi Liang, Hao Li, Guangyi Liu*.
+  Arxiv 2026. [[paper](https://arxiv.org/abs/2610.00544)] [[code](https://github.com/TingtingLiao/memorizon)] [[project](https://tingtingliao.github.io/memorizon/)]
+
+- 🔍
+  **SceneMemBench: A Benchmark for Scene Memory in Interactive Video World Models**.
+  *Yuheng Si, Linye Lyu, Jiawei Zhou, Lingyi Du, Nanfei Ye, Aobo Liu, Yu Liu, Yu Li, Cheng Zhuo*.
+  Arxiv 2026. [[paper](https://arxiv.org/abs/2611.31803)] [[code](https://github.com/Yuheng-Si/SceneMemBench)] [[project](https://yuheng-si.github.io/SceneMemBench/)] [[data](https://huggingface.co/datasets/scenemembench/SceneMemBench)]
+
 ### <a name="visual-navigation"></a> Visual Navigation
 
 - 🏃
@@ -422,6 +498,17 @@ When sending PRs, please put the new paper at the correct chronological position
   **Enhancing optical-flow-based control by learning visual appearance cues for flying robots**.
   *G. C. H. E. de Croon, C. De Wagter, T. Seidl*.
   Nature Machine Intelligence 2021. [[paper](https://www.nature.com/articles/s42256-020-00279-7)]
+
+- 📊
+  **Soft Expectation and Deep Maximization for Image Feature Detection**.
+  *Alexander Mai, Allen Yang, Dominique E. Meyer*.
+  Arxiv 2021. [[paper](https://arxiv.org/abs/2104.10291)] [[code](https://gitlab.com/confidence_painting/cpaint)]
+
+- 🔍
+  **Towards Accurate Loop Closure Detection in Semantic SLAM With 3D Semantic Covisibility Graphs**.
+  *Zhentian Qian, Jie Fu, Jing Xiao*.
+  IEEE Robotics and Automation Letters 2022. [[paper](https://doi.org/10.1109/LRA.2022.3145066)]
+
 - 📊 🏃
   **Simultaneous localization and mapping architecture for small bodies and space exploration.**.
   *Bettens, A., Morrell, B., Coen, M., Wu, X., Gibbens, P., & Chamitoff, G.*.
@@ -615,6 +702,11 @@ When sending PRs, please put the new paper at the correct chronological position
   **Scene Simulation and Cooperative Target Detection During UAV Autonomous Landing**.
   *Le Qi, Baoxi Yuan, Peng Ma, Yingxia Guo, Feng Wang, Chen Mi*.
   ICRIS 2020. [[paper](https://doi.org/10.1109/icris52159.2020.00018)]
+
+- 📊
+  **Learning to Estimate Kernel Scale and Orientation of Defocus Blur with Asymmetric Coded Aperture**.
+  *Jisheng Li, Qi Dai, Jiangtao Wen*.
+  ICASSP 2021. [[paper](https://doi.org/10.1109/ICASSP39728.2021.9413920)]
 
 - 🏃
   **iFANnpp: Nuclear Power Plant Digital Twin for Robots and Autonomous Intelligence**.
