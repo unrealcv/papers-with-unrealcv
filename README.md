@@ -176,6 +176,11 @@ When sending PRs, please put the new paper at the correct chronological position
   ICME 2025. [[paper](https://doi.org/10.1109/ICME59968.2025.11209188)]
 
 ### <a name="activity"></a> Activity Recognition
+- 📊
+  **RSA: Randomized Simulation as Augmentation for Robust Human Action Recognition**.
+  *Yi Zhang, Xinyue Wei, Weichao Qiu, Zihao Xiao, Gregory D. Hager, Alan Yuille*.
+  Arxiv 2019. [[paper](https://arxiv.org/abs/1912.01180)]
+
 - 🔍
   **Identity Preserve Transform: Understand What Activity Classification Models Have Learnt**.
   *Jialing Lyu, Weichao Qiu, Xinyue Wei, Yi Zhang, Alan Yuille, Zheng-Jun Zha*.
@@ -221,6 +226,11 @@ When sending PRs, please put the new paper at the correct chronological position
   **Real-World Depth Recovery via Structure Uncertainty Modeling and Inaccurate GT Depth Fitting**.
   *Delong Suzhang, Meng Yang*.
   Arxiv 2025. [[paper](https://arxiv.org/abs/2504.11820)]
+
+- 🔍
+  **A Comprehensive Evaluation of Monocular Depth Estimation Methods in Low-Altitude Forest Environment**.
+  *Jiwen Jia, Junhua Kang, Lin Chen, Xiang Gao, Borui Zhang, Guijun Yang*.
+  Remote Sensing 2025. [[paper](https://doi.org/10.3390/rs17040717)]
 
 - 📊 🔍
   **PacGDC: Label-Efficient Generalizable Depth Completion with Projection Ambiguity and Consistency**.
@@ -275,6 +285,12 @@ When sending PRs, please put the new paper at the correct chronological position
   **View Planning Using Discrete Optimization for 3D Reconstruction of Row Crops**.
   *Athanasios Bacharis, Henry J. Nelson and Nikolaos Papanikolopoulos*.
   IROS 2022. [[paper](https://ieeexplore.ieee.org/abstract/document/9981209)]
+
+- 🔍
+  **Topology-based UAV path planning for multi-view stereo 3D reconstruction of complex structures**.
+  *Zhexiong Shang, Zhigang Shen*.
+  Complex & Intelligent Systems 2023. [[paper](https://doi.org/10.1007/s40747-022-00831-5)]
+
 - 📊
   **YOWO: You Only Walk Once to Jointly Map an Indoor Scene and Register Ceiling-Mounted Cameras**.
   *Fan Yang, Sosuke Yamao, Ikuo Kusajima, Atsunori Moteki, Shoichi Masui, Shan Jiang*
@@ -295,6 +311,11 @@ When sending PRs, please put the new paper at the correct chronological position
  *Yiming Zuo\*, Weichao Qiu\*, Lingxi Xie, Fangwei Zhong, Yizhou Wang, Alan Yuille*.
   CVPR 2019. [[paper](https://arxiv.org/abs/1812.00725)] [[code](https://github.com/zuoym15/craves.ai)]
 
+- 🔍
+  **Car Pose in Context: Accurate Pose Estimation with Ground Plane Constraints**.
+  *Pengfei Li, Weichao Qiu, Michael Peven, Gregory D. Hager, Alan L. Yuille*.
+  Arxiv 2019. [[paper](https://arxiv.org/abs/1912.04363)]
+
 - 📊 
   **Learning from Synthetic Animals**.
   *Jiteng Mu\*, Weichao Qiu\*, Gregory Hager, Alan Yuille*.
@@ -311,6 +332,11 @@ When sending PRs, please put the new paper at the correct chronological position
   ICRA 2020. [[paper](https://ieeexplore.ieee.org/abstract/document/9197244)] [[project](https://pedropro.github.io/project/urso/)]
 
 - 📊
+  **6DoF Pose Estimation for Industrial Manipulation Based on Synthetic Data**.
+  *Manuel Brucker, Maximilian Durner, Zoltán-Csaba Márton, Ferenc Bálint-Benczédi, Martin Sundermeyer, Rudolph Triebel*.
+  Proceedings of the 2018 International Symposium on Experimental Robotics 2020. [[paper](https://doi.org/10.1007/978-3-030-33950-0_58)]
+
+- 📊
   **From Synthetic to Real: Unsupervised Domain Adaptation for Animal Pose Estimation**.
   *Chen Li, Gim Hee Lee*.
   CVPR 2021. [[paper](https://openaccess.thecvf.com/content/CVPR2021/html/Li_From_Synthetic_to_Real_Unsupervised_Domain_Adaptation_for_Animal_Pose_CVPR_2021_paper.html)] [[code](https://github.com/chaneyddtt/UDA-Animal-Pose)]
@@ -324,6 +350,11 @@ When sending PRs, please put the new paper at the correct chronological position
   **A Unified Framework for Domain Adaptive Pose Estimation**.
   *Donghyun Kim, Kaihong Wang, Kate Saenko, Margrit Betke, Stan Sclaroff*.
   ECCV 2022. [[paper](https://doi.org/10.1007/978-3-031-19827-4_35)]
+
+- 🔍
+  **Pose Estimation for Two-View Panoramas Based on Keypoint Matching: A Comparative Study and Critical Analysis**.
+  *Jeffri Murrugarra-Llerena, Thiago L. T. da Silveira, Claudio R. Jung*.
+  CVPR Workshops (OmniCV) 2022. [[paper](https://openaccess.thecvf.com/content/CVPR2022W/OmniCV/html/Murrugarra-Llerena_Pose_Estimation_for_Two-View_Panoramas_Based_on_Keypoint_Matching_A_CVPRW_2022_paper.html)]
 
 - 🏃
   **Proactive Multi-Camera Collaboration for 3D Human Pose Estimation**.
@@ -340,6 +371,16 @@ When sending PRs, please put the new paper at the correct chronological position
   *Tobias Baumgartner, Stefanie Klatt*. CVPR-W 2023. [[paper](https://openaccess.thecvf.com/content/CVPR2023W/CVSports/papers/Baumgartner_Monocular_3D_Human_Pose_Estimation_for_Sports_Broadcasts_Using_Partial_CVPRW_2023_paper.pdf) ] 
   [[code](https://github.com/tobibaum/PartialSportsFieldReg_3DHPE)]
 
+- 📊
+  **Animal Pose Estimation Based on 3D Priors**.
+  *Xiaowei Dai, Shuiwang Li, Qijun Zhao, Hongyu Yang*.
+  Applied Sciences 2023. [[paper](https://doi.org/10.3390/app13031466)]
+
+- 📊 🔍
+  **FilterformerPose: Satellite Pose Estimation Using Filterformer**.
+  *Ruida Ye, Lifen Wang, Yuan Ren, Yujing Wang, Xiaocen Chen, Yufei Liu*.
+  Sensors 2023. [[paper](https://doi.org/10.3390/s23208633)]
+
 - 🔍
   **Human Pose As Compositional Tokens**.
   *Zigang Geng, Chunyu Wang, Yixuan Wei, Ze Liu, Houqiang Li, Han Hu*.
@@ -350,10 +391,25 @@ When sending PRs, please put the new paper at the correct chronological position
   *Arunkumar Rathinam, Haytam Qadadri, Djamila Aouada*.
   ICRA 2024. [[paper](https://ieeexplore.ieee.org/document/10611231)] [[code](https://github.com/ArunkumarRathinam/SPADES)]
 
+- 📊
+  **Accurate Robot Arm Attitude Estimation Based on Multi-View Images and Super-Resolution Keypoint Detection Networks**.
+  *Ling Zhou, Ruilin Wang, Liyan Zhang*.
+  Sensors 2024. [[paper](https://doi.org/10.3390/s24010305)]
+
 - 📊 🔍
   **Geometry-Biased Transformer for Robust Multi-View 3D Human Pose Reconstruction**.
   *Olivier Moliner, Sangxia Huang, Kalle Åström*.
   FG 2024. [[paper](https://doi.org/10.1109/FG59268.2024.10581930)]
+
+- 📊
+  **Spacecraft Homography Pose Estimation with Single-Stage Deep Convolutional Neural Network**.
+  *Shengpeng Chen, Wenyi Yang, Wei Wang, Jianting Mai, Jian Liang, Xiaohu Zhang*.
+  Sensors 2024. [[paper](https://doi.org/10.3390/s24061828)]
+
+- 📊 🔍
+  **Balance-URSONet: A Real-Time Efficient Pose Spacecraft Estimation Network**.
+  *Zhiyu Bi, Ming Chen, Guopeng Ding, Haodong Yan, Shihao Han, Zhaoxiong Li, Ruixue Ma*.
+  Aerospace 2025. [[paper](https://doi.org/10.3390/aerospace12090840)]
 
 - 📊
   **2D Pre-Training for 3D Pose Estimation**.
@@ -375,6 +431,11 @@ When sending PRs, please put the new paper at the correct chronological position
   **5D Light Field Synthesis from a Monocular Video**.
   *Kyuho Bae, Andre Ivan, Hajime Nagahara, In Kyu Park*.
   Arxiv 2019. [[paper](https://arxiv.org/abs/1912.10687)]
+
+- 📊
+  **Deep Recurrent Network for Fast and Full-Resolution Light Field Deblurring**.
+  *Jonathan Samuel Lumentut, Tae Hyun Kim, Ravi Ramamoorthi, In Kyu Park*.
+  IEEE Signal Processing Letters 2019. [[paper](https://doi.org/10.1109/LSP.2019.2947379)]
 
 - 📊
   **Deep Multi Depth Panoramas for View Synthesis**.
@@ -411,10 +472,21 @@ When sending PRs, please put the new paper at the correct chronological position
 ## <a name="embodied-vision"></a> Embodied Vision
 
 ### <a name="general-simulation"></a> General Simulation/Datasets
+- 📊
+  **Cellular Automata Simulation on FPGA for Training Neural Networks with Virtual World Imagery**.
+  *Olivier Van Acker, Oded Lachish, Graeme Burnett*.
+  Arxiv 2017. [[paper](https://arxiv.org/abs/1711.07951)]
+
 - 🏃
   **Hierarchical Episodic Control**.
   *Rong Feng Zhou, Zhisheng Zhang, Yuan Wang*.
   Applied Sciences 2023. [[paper](https://doi.org/10.3390/app132011544)]
+
+- 🏃
+  **RealTHASC—a cyber-physical XR testbed for AI-supported real-time human autonomous systems collaborations**.
+  *Andre Paradise, Sushrut Surve, Jovan C. Menezes, Madhav Gupta, Vaibhav Bisht, Kyung Rak Jang, Cong Liu, Suming Qiu, Junyi Dong, Jane Shin, Silvia Ferrari*.
+  Frontiers in Virtual Reality 2023. [[paper](https://doi.org/10.3389/frvir.2023.1210211)]
+
 - 🏃 📊 🔍 
   **UnrealZoo: Enriching Photo-realistic Virtual Worlds for Embodied AI**.
   *Fangwei Zhong, Kui Wu, Churan Wang, Hao Chen, Hai Ci, Zhoujun Li, Yizhou Wang*.
@@ -473,6 +545,11 @@ When sending PRs, please put the new paper at the correct chronological position
   *Yiyan Ji, Ziteng Feng, Jiayi Tian, Qianqian Xie, Jingbo Wang, Jiaming Wang, Hang Zhang, Fei Wang, Yuting Xu, Tianlin Zhang, Xu Hu, Xiuxian Li, Wei Zhang, Mingyang Yin, Jia Lu, Junran Peng, Zhaoxiang Zhang, Mu Xu, Jiaheng Liu*.
   Arxiv 2026. [[paper](https://arxiv.org/abs/2611.36464)] [[code](https://github.com/NJU-LINK/EmbodiedExploreGym)] [[project](https://nju-link.github.io/EmbodiedExploreGym.github.io/)]
 
+- 🏃 🔍
+  **ABot-AgentOS: A General Robotic Agent OS with Lifelong Multi-modal Memory**.
+  *Jiayi Tian, Shiao Liu, Yuting Xu, Jia Lu, Zihao Guan, Honglin Han, Di Yang, Minqi Gu, Yifei Qian, Tianlin Zhang, Yanqing Zhu, Zeqian Ye, Menglin Yang, Fei Wang, Xu Hu, Xiuxian Li, Wei Zhang, Shihui Su, Yiyan Ji, Jingbo Wang, Ziteng Feng, Jiaheng Liu, Zhaoxiang Zhang, Xiaolong Wu, Zixiao Tang, Zhining Gu, Yang Cai, Linbo Zheng, Jingjing Ma, Mingyang Yin, Zedong Chu, Wenbin Tang, Mu Xu*.
+  Arxiv 2026. [[paper](https://arxiv.org/abs/2607.10350)]
+
 - 📊
   **Memorizon: Training World Models Beyond Their Context Window**.
   *Tingting Liao, Xuezhi Liang, Hao Li, Guangyi Liu*.
@@ -485,10 +562,21 @@ When sending PRs, please put the new paper at the correct chronological position
 
 ### <a name="visual-navigation"></a> Visual Navigation
 
+- 🔍
+  **An Orientation Factor for Object-Oriented SLAM**.
+  *Natalie Jablonsky, Michael Milford, Niko Sünderhauf*.
+  Arxiv 2018. [[paper](https://arxiv.org/abs/1809.06977)]
+
 - 🏃
   **An Improved Method Based on Deep Reinforcement Learning for Target Searching**.
   *Xiao Long Wei, Xiang Lin Huang, Tao Lu, Ge Ge Song*.
   International Conference on Robotics and Automation Engineering (ICRAE) 2019. [[paper](https://ieeexplore.ieee.org/abstract/document/9043821)]
+
+- 🔍
+  **Fisher Information Field: an Efficient and Differentiable Map for Perception-aware Planning**.
+  *Zichao Zhang, Davide Scaramuzza*.
+  Arxiv 2020. [[paper](https://arxiv.org/abs/2008.03324)]
+
 - 🏃
   **Training an Agent to Find and Reach an Object in Different Environments using Visual Reinforcement Learning and Transfer Learning**.
  *Evelyn Conceição Santos Batista, Wouter Caarls, Leonardo A. Forero, Marco Aurélio C. Pacheco*.
@@ -499,6 +587,11 @@ When sending PRs, please put the new paper at the correct chronological position
   *G. C. H. E. de Croon, C. De Wagter, T. Seidl*.
   Nature Machine Intelligence 2021. [[paper](https://www.nature.com/articles/s42256-020-00279-7)]
 
+- 🔍
+  **Experimental Analysis of Appearance Maps as Descriptor Manifolds Approximations**.
+  *Alberto Jaenal, Francisco-Angel Moreno, Javier Gonzalez-Jimenez*.
+  Computer Analysis of Images and Patterns 2021. [[paper](https://doi.org/10.1007/978-3-030-89131-2_10)]
+
 - 📊
   **Soft Expectation and Deep Maximization for Image Feature Detection**.
   *Alexander Mai, Allen Yang, Dominique E. Meyer*.
@@ -508,6 +601,11 @@ When sending PRs, please put the new paper at the correct chronological position
   **Towards Accurate Loop Closure Detection in Semantic SLAM With 3D Semantic Covisibility Graphs**.
   *Zhentian Qian, Jie Fu, Jing Xiao*.
   IEEE Robotics and Automation Letters 2022. [[paper](https://doi.org/10.1109/LRA.2022.3145066)]
+
+- 🏃
+  **Frustumbug: a 3D mapless stereo-vision-based bug algorithm for Micro Air Vehicles**.
+  *R.S. Meester, T. van Dijk, C. De Wagter, G.C.H.E. de Croon*.
+  IMAV 2023. [[paper](https://www.imavs.org/papers/2023/9.pdf)]
 
 - 📊 🏃
   **Simultaneous localization and mapping architecture for small bodies and space exploration.**.
@@ -578,6 +676,16 @@ When sending PRs, please put the new paper at the correct chronological position
   **UAV-Flow++: A Unified Suite for Benchmarking and Learning Language-Guided UAV Flight**.
   *Donglin Yang, Xiangyu Wang, Yu Zhong, Wenhao Zheng, Zihan Ding, Yue Liao, Hongsheng Li, Ke Xu, Si Liu*.
   Arxiv 2026. [[paper](https://arxiv.org/abs/2611.17163)]
+
+- 🏃
+  **AeroPilot: Unifying Aerial Vision-Language Navigation through Skill Composition**.
+  *Shizhou Zhang, Zequan Wang, Yinghui Xing, Yang Jin, Le Liu, Di Xu, Peng Wang*.
+  Arxiv 2026. [[paper](https://arxiv.org/abs/2612.09613)]
+
+- 🏃
+  **ReMemGeo: Recurrent Memory of Geometry for UAV Navigation**.
+  *Le Liu, Yiheng Zhang, Zefan Tian, Shizhou Zhang, Yuhang Yang, Yuteng Ye, Xueqiang Lv, Xuan Gao, Di Xu*.
+  Arxiv 2026. [[paper](https://arxiv.org/abs/2612.20068)]
 
 ### <a name="active-tracking"></a> Active Object Tracking
 - 🏃 
@@ -681,6 +789,21 @@ When sending PRs, please put the new paper at the correct chronological position
   *Shaoan Wang, Jiazhao Zhang, Minghan Li, Jiahang Liu, Anqi Li, Kui Wu, Fangwei Zhong, Junzhi Yu, Zhizheng Zhang, He Wang*.
   ICRA 2026. [[paper](https://arxiv.org/abs/2510.07134)] [[project](https://pku-epic.github.io/TrackVLA-plus-plus-Web)]
 
+- 🏃 🔍
+  **Action-Conditioned Mamba with Conformal Recovery for PTZ-Based UAV Tracking**.
+  *Ziliang Sang, Wei Han, Hongwei Liu*.
+  Drones 2026. [[paper](https://doi.org/10.3390/drones10090703)]
+
+- 🏃
+  **Motion Conditioned World Modeling for Embodied Visual Tracking**.
+  *Jiahao Zhang, Xuan Yao, Junyu Gao, Changsheng Xu*.
+  Arxiv 2026. [[paper](https://arxiv.org/abs/2611.32900)]
+
+- 🏃
+  **WorldWeave: Rethinking Embodied Navigation through Cross-Task World Modeling**.
+  *Xuan Yao, Jiahao Zhang, Rongjunchen Zhang, Kaixuan Huang, Junyu Gao, Changsheng Xu*.
+  Arxiv 2026. [[paper](https://arxiv.org/abs/2611.28553)]
+
 ### <a name="multi-agent"></a> Multi-Agent Cooperation
 - 🏃
   **Pose-Assisted Multi-Camera Collaboration for Active Object Tracking**.
@@ -697,6 +820,11 @@ When sending PRs, please put the new paper at the correct chronological position
   *Hai Ci\*, Mickel Liu\*, Xuehai Pan\*, Fangwei Zhong, Yizhou Wang*.
   ICLR 2023. [[paper](https://openreview.net/pdf?id=CPIy9TWFYBG)] [[project](https://sites.google.com/view/active3dpose)]
 
+- 🏃
+  **Safe and Interpretable Multimodal Path Planning for Multi-Agent Cooperation**.
+  *Haojun Shi, Suyu Ye, Katherine M. Guerrerio, Jianzhi Shen, Yifan Yin, Daniel Khashabi, Chien-Ming Huang, Tianmin Shu*.
+  Arxiv 2026. [[paper](https://arxiv.org/abs/2602.19304)]
+
 ### <a name="Applications"></a> Applications
 - 📊 🔍
   **Scene Simulation and Cooperative Target Detection During UAV Autonomous Landing**.
@@ -707,6 +835,26 @@ When sending PRs, please put the new paper at the correct chronological position
   **Learning to Estimate Kernel Scale and Orientation of Defocus Blur with Asymmetric Coded Aperture**.
   *Jisheng Li, Qi Dai, Jiangtao Wen*.
   ICASSP 2021. [[paper](https://doi.org/10.1109/ICASSP39728.2021.9413920)]
+
+- 📊
+  **Can Synthetic Data Improve Multi-Class Counting of Surgical Instruments?**.
+  *James Ireland, Ibrahim Radwan, Damith Herath, Roland Goecke*.
+  DICTA 2022. [[paper](https://doi.org/10.1109/dicta56598.2022.10034591)]
+
+- 🏃
+  **Inspector: Pixel-Based Automated Game Testing via Exploration, Detection, and Investigation**.
+  *Guoqing Liu, Mengzhang Cai, Li Zhao, Tao Qin, Adrian Brown, Jimmy Bischoff, Tie-Yan Liu*.
+  IEEE CoG 2022. [[paper](https://doi.org/10.1109/cog51982.2022.9893630)]
+
+- 📊 🔍
+  **Testing the reliability of monocular obstacle detection methods in a simulated 3D factory environment**.
+  *Marius Wenning, Anton Akira Backhaus, Tobias Adlon, Peter Burggräf*.
+  Journal of Intelligent Manufacturing 2022. [[paper](https://doi.org/10.1007/s10845-022-01983-4)]
+
+- 🏃
+  **Preference-conditioned Pixel-based AI Agent For Game Testing**.
+  *Sherif Abdelfattah, Adrian Brown, Pushi Zhang*.
+  IEEE CoG 2023. [[paper](https://doi.org/10.1109/cog57401.2023.10333200)]
 
 - 🏃
   **iFANnpp: Nuclear Power Plant Digital Twin for Robots and Autonomous Intelligence**.
