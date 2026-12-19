@@ -3,10 +3,11 @@
 
 This is a list of papers that use [UnrealCV](unrealcv.org), an open source project to help researchers build virtual worlds using [Unreal Engine 4/5](www.unrealengine.com). 
 The papers are categorized by their applications, such as semantic understanding, 3D vision, embodied vision, etc.
+The list includes direct use of UnrealCV and downstream use of platforms or datasets built with UnrealCV; downstream use does not necessarily imply direct calls to the UnrealCV API.
 
 The following labels are used to indicate the usage of UnrealCV in each paper:
 
-- 📊`Dataset`: generate synthetic dataset for training.
+- 📊`Dataset`: generate or use synthetic datasets for training.
 - 🔍`Diagnosis`: control the factor for model diagnosis.
 - 🏃`Interaction`: train/test agent(s) by interacting with the virtual worlds (e.g., RL).
 
@@ -96,7 +97,7 @@ When sending PRs, please put the new paper at the correct chronological position
 ### <a name="text-detection"></a> Text Detection and Recognition
 - 📊
   **UnrealText: Synthesizing Realistic Scene Text Images from the Unreal World**.
-  *Minghui Liao, Guan Pang, Jing Huang, Tal Hassner, Xiang Bai*.
+  *Shangbang Long, Cong Yao*.
   CVPR 2020. [[paper](https://arxiv.org/abs/2003.10608)] [[code](https://github.com/Jyouhou/UnrealText)]
 
 - 📊 
@@ -104,11 +105,26 @@ When sending PRs, please put the new paper at the correct chronological position
  *Weijia Wu, Ning Lu, Enze Xie, Yuxing Wang, Wenwen Yu, Cheng Yang, Hong Zhou*.
  ACCV 2020. [[paper](https://openaccess.thecvf.com/content/ACCV2020/papers/Wu_Synthetic-to-Real_Unsupervised_Domain_Adaptation_for_Scene_Text_Detection_in_the_ACCV_2020_paper.pdf)] [[code](https://github.com/weijiawu/SyntoReal_STD)]
 
+- 📊
+  **TextNeRF: A Novel Scene-Text Image Synthesis Method based on Neural Radiance Fields**.
+  *Jialei Cui, Jianwei Du, Wenzhuo Liu, Zhouhui Lian*.
+  CVPR 2024. [[paper](https://openaccess.thecvf.com/content/CVPR2024/html/Cui_TextNeRF_A_Novel_Scene-Text_Image_Synthesis_Method_based_on_Neural_CVPR_2024_paper.html)] [[code](https://github.com/cuijl-ai/TextNeRF)]
+
 ### <a name="person-reid"></a> Person Re-identification
 - 📊
   **UnrealPerson: An Adaptive Pipeline for Costless Person Re-identification**.
   *Tianyu Zhang, Lingxi Xie, Longhui Wei, Zijie Zhuang, Yongfei Zhang, Bo Li, Qi Tian*.
   CVPR 2021. [[paper](https://arxiv.org/abs/2012.04268v2)] [[code](https://github.com/FlyHighest/UnrealPerson)]
+
+- 🔍
+  **Ranking Models in Unlabeled New Environments**.
+  *Xiaoxiao Sun, Yunzhong Hou, Weijian Deng, Hongdong Li, Liang Zheng*.
+  ICCV 2021. [[paper](https://openaccess.thecvf.com/content/ICCV2021/html/Sun_Ranking_Models_in_Unlabeled_New_Environments_ICCV_2021_paper.html)] [[code](https://github.com/sxzrt/Proxy-Set)]
+
+- 📊
+  **Cloning Outfits From Real-World Images to 3D Characters for Generalizable Person Re-Identification**.
+  *Yanan Wang, Xuezhi Liang, Shengcai Liao*.
+  CVPR 2022. [[paper](https://openaccess.thecvf.com/content/CVPR2022/html/Wang_Cloning_Outfits_From_Real-World_Images_to_3D_Characters_for_Generalizable_CVPR_2022_paper.html)]
 
 - 📊
   **Robust Person Re-Identification with Wireless Signals**
@@ -118,6 +134,16 @@ When sending PRs, please put the new paper at the correct chronological position
   **InfinitePerson: Innovating Synthetic Data Creation for Generalization Person Re-Identification**.
   *YingGuoqing Zhang; Jin Li; Yuhui Zheng; Ruili Wang*.
    IEEE Transactions on Circuits and Systems for Video Technology. [[paper](https://ieeexplore.ieee.org/abstract/document/10764763)] [[code](https://github.com/zhguoqing/InfinitePerson)]
+
+- 🔍
+  **Identity-Seeking Self-Supervised Representation Learning for Generalizable Person Re-Identification**.
+  *Zhaopeng Dou, Zhongdao Wang, Yali Li, Shengjin Wang*.
+  ICCV 2023. [[paper](https://openaccess.thecvf.com/content/ICCV2023/html/Dou_Identity-Seeking_Self-Supervised_Representation_Learning_for_Generalizable_Person_Re-Identification_ICCV_2023_paper.html)]
+
+- 📊
+  **Large-Scale Training Data Search for Object Re-Identification**.
+  *Yue Yao, Tom Gedeon, Liang Zheng*.
+  CVPR 2023. [[paper](https://openaccess.thecvf.com/content/CVPR2023/html/Yao_Large-Scale_Training_Data_Search_for_Object_Re-Identification_CVPR_2023_paper.html)] [[code](https://github.com/yorkeyao/SnP)]
 
 ### <a name="activity"></a> Activity Recognition
 - 🔍
@@ -165,6 +191,11 @@ When sending PRs, please put the new paper at the correct chronological position
   **Real-World Depth Recovery via Structure Uncertainty Modeling and Inaccurate GT Depth Fitting**.
   *Delong Suzhang, Meng Yang*.
   Arxiv 2025. [[paper](https://arxiv.org/abs/2504.11820)]
+
+- 📊 🔍
+  **PacGDC: Label-Efficient Generalizable Depth Completion with Projection Ambiguity and Consistency**.
+  *Haotian Wang, Aoran Xiao, Xiaoqin Zhang, Meng Yang, Shijian Lu*.
+  ICCV 2025. [[paper](https://openaccess.thecvf.com/content/ICCV2025/html/Wang_PacGDC_Label-Efficient_Generalizable_Depth_Completion_with_Projection_Ambiguity_and_Consistency_ICCV_2025_paper.html)]
 
 ### <a name="reconstruction"></a> Scene Reconstruction
 - 📊
@@ -237,6 +268,12 @@ When sending PRs, please put the new paper at the correct chronological position
   **Deep Learning for Spacecraft Pose Estimation from Photorealistic Rendering**.
   *Pedro F. Proença, Yang Gao*.
   ICRA 2020. [[paper](https://ieeexplore.ieee.org/abstract/document/9197244)] [[project](https://pedropro.github.io/project/urso/)]
+
+- 📊
+  **From Synthetic to Real: Unsupervised Domain Adaptation for Animal Pose Estimation**.
+  *Chen Li, Gim Hee Lee*.
+  CVPR 2021. [[paper](https://openaccess.thecvf.com/content/CVPR2021/html/Li_From_Synthetic_to_Real_Unsupervised_Domain_Adaptation_for_Animal_Pose_CVPR_2021_paper.html)] [[code](https://github.com/chaneyddtt/UDA-Animal-Pose)]
+
 - 📊 
  **Learning From Synthetic Vehicles**.
  *Tae Soo Kim, Bohoon Shim, Michael Peven, Weichao Qiu, Alan Yuille, Gregory D. Hager*.
@@ -257,6 +294,11 @@ When sending PRs, please put the new paper at the correct chronological position
   *Tobias Baumgartner, Stefanie Klatt*. CVPR-W 2023. [[paper](https://openaccess.thecvf.com/content/CVPR2023W/CVSports/papers/Baumgartner_Monocular_3D_Human_Pose_Estimation_for_Sports_Broadcasts_Using_Partial_CVPRW_2023_paper.pdf) ] 
   [[code](https://github.com/tobibaum/PartialSportsFieldReg_3DHPE)]
 
+- 🔍
+  **Human Pose As Compositional Tokens**.
+  *Zigang Geng, Chunyu Wang, Yixuan Wei, Ze Liu, Houqiang Li, Han Hu*.
+  CVPR 2023. [[paper](https://openaccess.thecvf.com/content/CVPR2023/html/Geng_Human_Pose_As_Compositional_Tokens_CVPR_2023_paper.html)] [[code](https://github.com/Gengzigang/PCT)]
+
 - 📊
   **SPADES: A Realistic Spacecraft Pose Estimation Dataset using Event Sensing**.
   *Arunkumar Rathinam, Haytam Qadadri, Djamila Aouada*.
@@ -266,6 +308,11 @@ When sending PRs, please put the new paper at the correct chronological position
   **2D Pre-Training for 3D Pose Estimation**.
   *Liyao Jiang, Ruichen Chen, Keith G. Mills*.
   Arxiv 2026. [[paper](https://arxiv.org/abs/2604.22830)] [[code](https://github.com/ECE740F21T01/pytorch-pose-hg-3d)]
+
+- 🔍
+  **SkelSplat: Robust Multi-view 3D Human Pose Estimation with Differentiable Gaussian Rendering**.
+  *Laura Bragagnolo, Leonardo Barcellona, Stefano Ghidoni*.
+  WACV 2026. [[paper](https://openaccess.thecvf.com/content/WACV2026/html/Bragagnolo_SkelSplat_Robust_Multi-view_3D_Human_Pose_Estimation_with_Differentiable_Gaussian_WACV_2026_paper.html)]
 
 ### <a name="view"></a> View Synthesis
 - 📊
