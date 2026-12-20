@@ -131,9 +131,9 @@ When sending PRs, please put the new paper at the correct chronological position
   Computer Vision and Image Understanding 2025. [[paper](https://doi.org/10.1016/j.cviu.2024.104224)]
 
 - 📊
-  **What Is Wrong with Synthetic Data for Scene Text Recognition? A Strong Synthetic Engine with Diverse Simulations and Self-Evolution**.
+  **What's Wrong with Synthetic Data for Scene Text Recognition? A Strong Synthetic Engine with Diverse Simulations and Self-Evolution**.
   *Xingsong Ye, Yongkun Du, JiaXin Zhang, Chen Li, Jing Lyu, Zhineng Chen*.
-  Arxiv 2026. [[paper](https://arxiv.org/abs/2602.06450)] [[code](https://github.com/YesianRohn/UnionST)]
+  CVPR 2026. [[paper](https://arxiv.org/abs/2602.06450)] [[code](https://github.com/YesianRohn/UnionST)] [[proceedings](https://openaccess.thecvf.com/content/CVPR2026/html/Ye_Whats_Wrong_with_Synthetic_Data_for_Scene_Text_Recognition_A_CVPR_2026_paper.html)]
 
 ### <a name="person-reid"></a> Person Re-identification
 - 📊
@@ -506,11 +506,6 @@ When sending PRs, please put the new paper at the correct chronological position
   IEEE Robotics and Automation Letters 2025. [[paper](https://arxiv.org/abs/2506.17516)]
 
 - 📊 🏃
-  **EmbRACE-3K: Embodied Reasoning and Action in Complex Environments**.
-  *Mingxian Lin, Wei Huang, Yitang Li, Chengjie Jiang, Kui Wu, Fangwei Zhong, Shengju Qian, Xin Wang, Xiaojuan Qi*.
-  Arxiv 2025. [[paper](https://arxiv.org/abs/2507.10548)]
-
-- 📊 🏃
   **SimWorld: An Open-ended Realistic Simulator for Autonomous Agents in Physical and Social Worlds**.
   *Jiawei Ren, Xiaokang Ye, Lingjun Mao, Xuhong He, Jianzhi Shen, Yiming Liang, Ruixuan Zhang, Tianai Yue, Yiqing Yang, Ryan Wu, Kevin Benavente, Rajiv Mandya Nagaraju, Muhammad Faayez, Xiyan Zhang, Dhruv Vivek Sharma, Xianrui Zhong, Ziqiao Ma, Tianmin Shu, Zhiting Hu, Lianhui Qin*.
   Arxiv 2025. [[paper](https://arxiv.org/abs/2512.01078)] [[project](https://simworld.org/)] [[code](https://github.com/SimWorld-AI/SimWorld)]
@@ -523,17 +518,17 @@ When sending PRs, please put the new paper at the correct chronological position
 - 📊 🏃
   **SimWorld Studio: Automatic Environment Generation with Evolving Coding Agent for Embodied Agent Learning**.
   *Haoqiang Kang, Xiaokang Ye, Yuhan Liu, Siddhant Hitesh Mantri, Lingjun Mao, James Fleming, Drishti Regmi, Lianhui Qin*.
-  Arxiv 2026. [[paper](https://arxiv.org/abs/2605.09423)] [[code](https://github.com/SimWorld-AI/SimWorld-Studio)]
+  NeurIPS 2026 (Poster). [[paper](https://arxiv.org/abs/2605.09423)] [[code](https://github.com/SimWorld-AI/SimWorld-Studio)] [[conference](https://neurips.cc/virtual/2026/poster/154877)]
 
 - 📊 🏃 🔍
   **LychSim: A Controllable and Interactive Simulation Framework for Vision Research**.
   *Wufei Ma, Chloe Wang, Siyi Chen, Jiawei Peng, Patrick Li, Alan Yuille*.
-  Arxiv 2026. [[paper](https://arxiv.org/abs/2605.12449)] [[project](https://lychsim.github.io/)] [[code](https://github.com/wufeim/LychSim)]
+  CVPR 2026 3D-LLM/VLA Workshop. [[paper](https://arxiv.org/abs/2605.12449)] [[project](https://lychsim.github.io/)] [[code](https://github.com/wufeim/LychSim)] [[workshop](https://3d-llm-vla.github.io/)]
 
 - 📊 🏃 🔍
-  **RescueBench: Can Embodied Agents Save Lives in the Wild ?**.
-  *Kui Wu, Beiyu Guo, Hao Chen, ShuHang Xu, Yuling Li, Yongdan Zeng, Zhoujun Li, Yizhou Wang, Fangwei Zhong*.
-  Arxiv 2026. [[paper](https://arxiv.org/abs/2606.01848)] [[code](https://github.com/UnrealZoo/RescueBench)]
+  **RescueBench: Can Embodied Agents Save Lives in the Wild?**.
+  *Kui Wu, Beiyu Guo, Hao Chen, Shuhang Xu, Yuling Li, Yongdan Zeng, Zhoujun Li, Yizhou Wang, Fangwei Zhong*.
+  NeurIPS 2026 Evaluations and Datasets Track (Poster). [[paper](https://arxiv.org/abs/2606.01848)] [[code](https://github.com/UnrealZoo/RescueBench)] [[conference](https://neurips.cc/virtual/2026/poster/139237)]
 
 - 🏃
   **BVR Sim: An Open and High-Throughput Environment for Heterogeneous Air-Combat Reinforcement Learning**
@@ -556,14 +551,19 @@ When sending PRs, please put the new paper at the correct chronological position
   Arxiv 2026. [[paper](https://arxiv.org/abs/2607.10350)]
 
 - 📊
-  **Memorizon: Training World Models Beyond Their Context Window**.
+  **Memorizon: Training World Model Beyond Their Context Window**.
   *Tingting Liao, Xuezhi Liang, Hao Li, Guangyi Liu*.
-  Arxiv 2026. [[paper](https://arxiv.org/abs/2610.00544)] [[code](https://github.com/TingtingLiao/memorizon)] [[project](https://tingtingliao.github.io/memorizon/)]
+  ICLR 2027. [[paper](https://arxiv.org/abs/2610.00544)] [[code](https://github.com/TingtingLiao/memorizon)] [[project](https://tingtingliao.github.io/memorizon/)] [[openreview](https://openreview.net/forum?id=OcVNcBSYvo&noteId=iNqBH9qhU6)]
 
 - 🔍
   **SceneMemBench: A Benchmark for Scene Memory in Interactive Video World Models**.
   *Yuheng Si, Linye Lyu, Jiawei Zhou, Lingyi Du, Nanfei Ye, Aobo Liu, Yu Liu, Yu Li, Cheng Zhuo*.
-  Arxiv 2026. [[paper](https://arxiv.org/abs/2611.31803)] [[code](https://github.com/Yuheng-Si/SceneMemBench)] [[project](https://yuheng-si.github.io/SceneMemBench/)] [[data](https://huggingface.co/datasets/scenemembench/SceneMemBench)]
+  ICLR 2027. [[paper](https://arxiv.org/abs/2611.31803)] [[code](https://github.com/Yuheng-Si/SceneMemBench)] [[project](https://yuheng-si.github.io/SceneMemBench/)] [[data](https://huggingface.co/datasets/scenemembench/SceneMemBench)] [[openreview](https://openreview.net/forum?id=JEKdHDyPb1&noteId=RUIIwFGSR8)]
+
+- 📊 🏃
+  **Embodied Reasoning and Action in Complex Environments**.
+  *Mingxian Lin, Wei Huang, Yitang Li, Chengjie Jiang, Kui Wu, Fangwei Zhong, Shengju Qian, Xin Wang, Xiaojuan Qi*.
+  ICLR 2027. [[paper](https://arxiv.org/abs/2507.10548)] [[openreview](https://openreview.net/forum?id=1FAprBGimt&noteId=I63XelgIBm)]
 
 ### <a name="visual-navigation"></a> Visual Navigation
 
@@ -650,7 +650,7 @@ When sending PRs, please put the new paper at the correct chronological position
 - 🏃 🔍
   **WorldVLN: Autoregressive World Action Model for Aerial Vision-Language Navigation**.
   *Baining Zhao, Jiacheng Xu, Weicheng Feng, Xin Zhang, Zhaolu Wang, Haoyang Wang, Shilong Ji, Ziyou Wang, Jianjie Fang, Zhiheng Zheng, Weichen Zhang, Yu Shang, Wei Wu, Chen Gao, Xinlei Chen, Yong Li*.
-  Arxiv 2026. [[paper](https://arxiv.org/abs/2605.15964)] [[code](https://github.com/EmbodiedCity/WorldVLN.code)] [[project](https://embodiedcity.github.io/WorldVLN/)]
+  NeurIPS 2026 (Poster). [[paper](https://arxiv.org/abs/2605.15964)] [[code](https://github.com/EmbodiedCity/WorldVLN.code)] [[project](https://embodiedcity.github.io/WorldVLN/)] [[conference](https://neurips.cc/virtual/2026/poster/150851)]
 
 - 📊 🏃
   **Think Like a Pilot: Fine-Grained Long-Horizon UAV Navigation**.
@@ -661,16 +661,6 @@ When sending PRs, please put the new paper at the correct chronological position
   **PIVOT: Perception-aware Independent Viewpoint Online Optimization**.
   *Yuyang Chen, Shekoufeh Sadeghi, Charuvahan Adhivarahan, Elton Lemos, Chen Wang, Sanjeev J. Koppal, Karthik Dantu*.
   Arxiv 2026. [[paper](https://arxiv.org/abs/2609.19510)] [[code](https://github.com/droneslab/PIVOT)] [[project](https://droneslab.github.io/PIVOT/)]
-
-- 📊 🏃
-  **DeliveryGym: An RL Environment for Long-Horizon Embodied Agent Planning with Adaptive Curriculum**.
-  *Haoqiang Kang, Yiming Zhang, Yiyang Guo, Chuying Li, Jianzhi Shen, Tianruo Rose Xu, Xiaokang Ye, Lianhui Qin*.
-  Arxiv 2026. [[paper](https://arxiv.org/abs/2609.19801)]
-
-- 🔍 🏃
-  **RT-Safe: Benchmarking Agent Safety in Real-Time Embodied Environment**.
-  *Tianruo Rose Xu, Jiawei Ren, Yichi Yang, Zhaoxu Zheng, Lianhui Qin*.
-  Arxiv 2026. [[paper](https://arxiv.org/abs/2610.09294)] [[code](https://github.com/XTRose29/RT-SAFE)] [[project](https://xtrose29.github.io/RT-SAFE/)]
 
 - 📊 🏃
   **DuoCook: An Overcooked-Inspired Benchmark for Visual Planning and Coordination**.
@@ -696,6 +686,16 @@ When sending PRs, please put the new paper at the correct chronological position
   **RAC-Nav: Benchmarking and Improving Social Robot Navigation in Dynamic Human Environments**.
   *Mengyang Li, Shengmin Song, Youquan Liu, Wenhui Wei, Alan Liang, Yu Yang, Runnan Chen, Yuexin Ma*.
   Arxiv 2026. [[paper](https://arxiv.org/abs/2612.28726)] [[code](https://github.com/SII-ESILab/RAC-Nav)] [[project](https://rac-nav.github.io/)] [[data](https://huggingface.co/datasets/SII-ESILab/RAC-NavBench)]
+
+- 📊 🏃
+  **DeliveryGym: An RL Environment for Long-Horizon Embodied Agent Planning with Adaptive Curriculum**.
+  *Haoqiang Kang, Yiming Zhang, Yiyang Guo, Chuying Li, Jianzhi Shen, Tianruo Rose Xu, Xiaokang Ye, Lianhui Qin*.
+  ICLR 2027. [[paper](https://arxiv.org/abs/2609.19801)] [[openreview](https://openreview.net/forum?id=L7FhES3m6f&noteId=BPDgAcDlwd)]
+
+- 🔍 🏃
+  **RT-Safe: Benchmarking Agent Safety in Real-Time Embodied Environment**.
+  *Tianruo Rose Xu, Jiawei Ren, Yichi Yang, Zhaoxu Zheng, Lianhui Qin*.
+  ICLR 2027. [[paper](https://arxiv.org/abs/2610.09294)] [[code](https://github.com/XTRose29/RT-SAFE)] [[project](https://xtrose29.github.io/RT-SAFE/)] [[openreview](https://openreview.net/forum?id=x9msPF2MuD&noteId=LCN7kEx3CJ)]
 
 ### <a name="active-tracking"></a> Active Object Tracking
 - 🏃 
