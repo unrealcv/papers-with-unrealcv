@@ -692,6 +692,11 @@ When sending PRs, please put the new paper at the correct chronological position
   *Le Liu, Yiheng Zhang, Zefan Tian, Shizhou Zhang, Yuhang Yang, Yuteng Ye, Xueqiang Lv, Xuan Gao, Di Xu*.
   Arxiv 2026. [[paper](https://arxiv.org/abs/2612.20068)]
 
+- 🏃 🔍
+  **RAC-Nav: Benchmarking and Improving Social Robot Navigation in Dynamic Human Environments**.
+  *Mengyang Li, Shengmin Song, Youquan Liu, Wenhui Wei, Alan Liang, Yu Yang, Runnan Chen, Yuexin Ma*.
+  Arxiv 2026. [[paper](https://arxiv.org/abs/2612.28726)] [[code](https://github.com/SII-ESILab/RAC-Nav)] [[project](https://rac-nav.github.io/)] [[data](https://huggingface.co/datasets/SII-ESILab/RAC-NavBench)]
+
 ### <a name="active-tracking"></a> Active Object Tracking
 - 🏃 
  **End-to-end Active Object Tracking via Reinforcement Learning**.
